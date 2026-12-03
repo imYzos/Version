@@ -1,11 +1,12 @@
 {
   "version": "6.0.6",
-  "url": "https://cdn.jsdelivr.net/gh/imYzos/Version@main/YzToolSetup.exe",
+  "url": "https://cdn.jsdelivr.net/gh/imYzos/Version@main/YzToolSetup.zip",
   "mirrors": [
-    "https://github.com/imYzos/Version/releases/latest/download/YzToolSetup.exe"
+    "https://github.com/imYzos/Version/releases/latest/download/YzToolSetup.zip"
   ],
-  "sha256": "32173de49bf1602e4fa9bd73fb2ef7551bcdebe43644c67404e0e846bc8cacbc",
-  "size": 12508069,
-  "notes": "在线更新源切换到国内可直连的 jsDelivr CDN，GitHub Release 作为备用镜像。",
+  "archive": true,
+  "sha256": "f5d34191cef779f143e74b438658a7030f360b7ff2b50a9e269e127dc8c1bc0f",
+  "size": 11958128,
+  "notes": "国内源走 jsDelivr CDN（zip 包，客户端自动解包），GitHub Release 作为备用镜像。",
   "mandatory": false
 }
