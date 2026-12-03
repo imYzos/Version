@@ -1,12 +1,12 @@
 {
-  "version": "6.0.6",
-  "url": "https://cdn.jsdelivr.net/gh/imYzos/Version@94b5224cc6e21dfb1b4e9e1739befea418ae0311/YzToolSetup.zip",
+  "version": "6.0.7",
+  "url": "https://cdn.jsdelivr.net/gh/imYzos/Version@bd0779c4a21b89bfa2f833590312009d84102696/YzToolSetup.zip",
   "mirrors": [
-    "https://github.com/imYzos/Version/releases/latest/download/YzToolSetup.zip"
+    "https://github.com/imYzos/Version/releases/download/v6.0.7/YzToolSetup.zip"
   ],
   "archive": true,
-  "sha256": "29cfabbd118b3ba79dac54b17b48bf868964bd358f89fc6e08e7e8c752c856da",
-  "size": 11959184,
-  "notes": "基础功能免费使用；YZOS 部署机器首次启动自动导入授权。",
+  "sha256": "f3d0afec1f994068be7e01c16ea373c49a19a31d8dd2c3cd6379f45b1f669065",
+  "size": 12036628,
+  "notes": "系统功能开关全部改为读取系统真实状态；修复 WiFi 开关导致 Win11 快捷设置 WiFi 按钮消失；修复恢复类开关点击时崩溃。",
   "mandatory": false
 }
