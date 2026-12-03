@@ -1,0 +1,8 @@
+{
+  "version": "6.0.6",
+  "url": "https://github.com/imYzos/Version/releases/latest/download/YzToolSetup.exe",
+  "sha256": "9e4b5cfc241170e28dca8e3e230d0fd3c6c9919462ccaa1a0dc61889c5579b42",
+  "size": 12510772,
+  "notes": "修复：电竞模式「进程能效节流」在系统不支持 ProcessPowerThrottling 的机器上假成功——该 API 直接返回 ERROR_INVALID_FUNCTION 时，之前核验写死成「已下发」绿灯；现在先探测能力，不支持就明确标「本机系统不支持，已跳过」，支持则用 GetProcessInformation 真实读回 StateMask\n修复：内置三套电源计划的「强制导入」在读不到 WPF 资源时直接失败（Invalid port / 内置电源计划文件缺失）——新增 g.resources 直读兜底，宿主程序集不是 YzTool、或 WPF 未初始化时也能正确解出 plan-yz/plan-intel/plan-amdx3d\n修复：三角洲「游戏本地设置（手柄失效）」可能报「内置方案缺失」——df-preset.ini 的读取同样补了两层兜底（按程序集名定位 + 安装目录 assets），不会再因为宿主环境不同而读不到方案\n修复：系统默认服务预设明明只差 1 项受保护服务（DPS）没改成，却整条弹「应用失败」——改为按已生效项数判定，改成功就返回成功并在说明里列出被系统保护的项\n修复：补运行库长期报「补齐失败（退出码 2）」——DirectX 9 的 dxwebsetup 官方链接已失效（HTTP 400），改为下载 DirectX 2010 离线包解包后静默安装（含 d3dx9/10/11、D3DCompiler、XInput 全套）；DX 检测同步扩到这五件套，VC++ / .NET / DX 逐项记账，失败会明确说是哪个组件，不会再一项失败就整体报错\n新增：CS 优化的「启动项优化」——里面分四步教你在 Steam / WeGame 里粘贴启动项，给出推荐组合和极简组合（都能一键复制），逐条解释每个参数是干嘛的，并提醒清理着色器缓存后要去 Steam 校验游戏完整性\n调整：CS 着色器缓存清理改成优先认新版 game\\core 目录，只删文件名带 shader 的四个 vpk（shaders_pc / shaders_vulkan），pak01、gameinfo、cfg、panorama 一律不动；清理入口只保留一个「清理」，不再给还原按钮\n调整：左侧导航「进程优化」改名为「系统进程优化」，图标换回旧的 CPU 芯片图形；游戏优化页对应卡片同步改名",
+  "mandatory": false
+}
