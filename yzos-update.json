@@ -1,12 +1,12 @@
 {
   "version": "6.0.6",
-  "url": "https://cdn.jsdelivr.net/gh/imYzos/Version@f0d85be2b24336cd068aca11a68c987f8117f706/YzToolSetup.zip",
+  "url": "https://cdn.jsdelivr.net/gh/imYzos/Version@94b5224cc6e21dfb1b4e9e1739befea418ae0311/YzToolSetup.zip",
   "mirrors": [
     "https://github.com/imYzos/Version/releases/latest/download/YzToolSetup.zip"
   ],
   "archive": true,
-  "sha256": "beb1353e7d002ded8b1d93a9069c7b06483980716b05c59b534ac651cd5925ff",
-  "size": 11959400,
-  "notes": "国内源走 jsDelivr CDN（zip 包，客户端自动解包），GitHub Release 作为备用镜像。",
+  "sha256": "29cfabbd118b3ba79dac54b17b48bf868964bd358f89fc6e08e7e8c752c856da",
+  "size": 11959184,
+  "notes": "基础功能免费使用；YZOS 部署机器首次启动自动导入授权。",
   "mandatory": false
 }
