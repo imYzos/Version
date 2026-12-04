@@ -1,12 +1,13 @@
 {
   "version": "6.0.7",
-  "url": "https://cdn.jsdelivr.net/gh/imYzos/Version@bd0779c4a21b89bfa2f833590312009d84102696/YzToolSetup.zip",
+  "url": "https://gcore.jsdelivr.net/gh/imYzos/Version@226ae00a0b9a2cff6862d2bdec3ecc3a65066dc8/YzToolSetup.zip",
   "mirrors": [
+    "https://jsd.onmicrosoft.cn/gh/imYzos/Version@226ae00a0b9a2cff6862d2bdec3ecc3a65066dc8/YzToolSetup.zip",
     "https://github.com/imYzos/Version/releases/download/v6.0.7/YzToolSetup.zip"
   ],
   "archive": true,
-  "sha256": "f3d0afec1f994068be7e01c16ea373c49a19a31d8dd2c3cd6379f45b1f669065",
-  "size": 12036628,
-  "notes": "系统功能开关全部改为读取系统真实状态；修复 WiFi 开关导致 Win11 快捷设置 WiFi 按钮消失；修复恢复类开关点击时崩溃。",
+  "sha256": "e57d4a797833c868ee397c4715400b30700962895a0cf27d103694d1f719ef6d",
+  "size": 12037845,
+  "notes": "系统功能开关全部改为读取系统真实状态；修复 WiFi 开关导致 Win11 快捷设置 WiFi 按钮消失；修复恢复类开关点击时崩溃；检查更新改为多源并发，修复超时失败。",
   "mandatory": false
 }
