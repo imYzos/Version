@@ -1,13 +1,13 @@
 {
   "version": "6.0.7",
-  "url": "https://gcore.jsdelivr.net/gh/imYzos/Version@226ae00a0b9a2cff6862d2bdec3ecc3a65066dc8/YzToolSetup.zip",
+  "url": "https://gitcode.com/imYzos/Version/releases/download/v6.0.7-1324/YzToolSetup.zip",
   "mirrors": [
-    "https://jsd.onmicrosoft.cn/gh/imYzos/Version@226ae00a0b9a2cff6862d2bdec3ecc3a65066dc8/YzToolSetup.zip",
-    "https://github.com/imYzos/Version/releases/download/v6.0.7/YzToolSetup.zip"
+    "https://github.com/imYzos/Version/releases/download/v6.0.7/YzToolSetup.zip",
+    "https://gcore.jsdelivr.net/gh/imYzos/Version@main/YzToolSetup.zip"
   ],
   "archive": true,
-  "sha256": "e57d4a797833c868ee397c4715400b30700962895a0cf27d103694d1f719ef6d",
-  "size": 12037845,
-  "notes": "系统功能开关全部改为读取系统真实状态；修复 WiFi 开关导致 Win11 快捷设置 WiFi 按钮消失；修复恢复类开关点击时崩溃；检查更新改为多源并发，修复超时失败。",
+  "sha256": "a5b0a217c180f2f1349dbd1e8909d506c96c9480d9e8ac56c926acb3d532f6e6",
+  "size": 12037800,
+  "notes": "系统功能开关全部改为读取系统真实状态；修复 WiFi 开关导致 Win11 快捷设置 WiFi 按钮消失；修复恢复类开关点击时崩溃；检查更新改为多源并发，修复超时失败；新增 GitCode 国内更新源。",
   "mandatory": false
 }
