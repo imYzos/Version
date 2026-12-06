@@ -1,10 +1,8 @@
 {
   "version": "6.0.8",
-  "url": "https://cdn.jsdelivr.net/gh/imYzos/Version@fe73b26901c8f22d0ef5a296eadc42aeb1399339/YzToolSetup.zip",
+  "url": "https://gh-proxy.com/https://github.com/imYzos/Version/releases/download/v6.0.8/YzToolSetup.zip",
   "mirrors": [
-    "https://cdn.jsdelivr.net/gh/imYzos/Version@fe73b26901c8f22d0ef5a296eadc42aeb1399339/YzToolSetup.zip",
-    "https://github.com/imYzos/Version/releases/download/v6.0.8/YzToolSetup.zip",
-    "https://raw.gitcode.com/imYzos/Version/raw/main/YzToolSetup.zip"
+    "https://ghproxy.net/https://github.com/imYzos/Version/releases/download/v6.0.8/YzToolSetup.zip https://gh-proxy.com/https://github.com/imYzos/Version/releases/download/v6.0.8/YzToolSetup.zip https://github.com/imYzos/Version/releases/download/v6.0.8/YzToolSetup.zip"
   ],
   "archive": true,
   "sha256": "91489b78f28aa38fc472674565de2e8b2724bf227dcfc34b21058b2dd125be70",
