@@ -5,7 +5,7 @@
     "https://ghproxy.net/https://github.com/imYzos/Version/releases/download/flux-runner-v1.0.1/FluxRunnerSetup_1.0.1.exe",
     "https://gh-proxy.com/https://github.com/imYzos/Version/releases/download/flux-runner-v1.0.1/FluxRunnerSetup_1.0.1.exe"
   ],
-  "sha256": "137cdbcf7bef458d37840f8d3b1d3f8a70e3c64db6cd960117e6e29fe454c336",
-  "size": 64208700,
+  "sha256": "f3726a665ebd5a08daa81895305f728ca912c2e84857b42b708ca1719dcb107f",
+  "size": 64208232,
   "notes": "新增：软件本体自动更新（打开即检查，发现新版本红字提示，点一下下载、校验、静默安装并自动打开新版本）；精选 Playbook 库自动联网检测每个包作者仓库是否有新版（发现新版本红标 + 一键更新）；精选库卡片显示已下载占用空间并支持删除；清理下载缓存按钮；部署日志窗口支持切换日志、导出到桌面/另存为。"
 }
