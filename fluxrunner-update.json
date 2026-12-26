@@ -1,11 +1,11 @@
 {
-  "version": "1.1.2",
-  "url": "https://github.com/imYzos/Version/releases/download/flux-runner-v1.1.2/FluxRunnerSetup_1.1.2.exe",
+  "version": "1.1.3",
+  "url": "https://github.com/imYzos/Version/releases/download/flux-runner-v1.1.3/FluxRunnerSetup_1.1.3.exe",
   "mirrors": [
-    "https://ghproxy.net/https://github.com/imYzos/Version/releases/download/flux-runner-v1.1.2/FluxRunnerSetup_1.1.2.exe",
-    "https://gh-proxy.com/https://github.com/imYzos/Version/releases/download/flux-runner-v1.1.2/FluxRunnerSetup_1.1.2.exe"
+    "https://ghproxy.net/https://github.com/imYzos/Version/releases/download/flux-runner-v1.1.3/FluxRunnerSetup_1.1.3.exe",
+    "https://gh-proxy.com/https://github.com/imYzos/Version/releases/download/flux-runner-v1.1.3/FluxRunnerSetup_1.1.3.exe"
   ],
-  "sha256": "391d33b05b08b4a2b4e17d7be6e5807be3af7ef1e9f1ee8e081c9c705923d6f7",
-  "size": 64415237,
-  "notes": "本机扫描到的 Playbook 卡片现在会正确显示包内图标（支持 Images/playbook.png 这类子目录图标）；7z 读取包内单文件增加了按文件名递归兜底。"
+  "sha256": "8b4d226f3fab66278fb1f81aeb212a920c503eff2081f8969d025fdf4e228c4f",
+  "size": 64416450,
+  "notes": "修复部署到「移除 OneDrive」附近时 Win11 弹出“没有足够的可用内存运行此程序”：runas: currentUser 的 !run 步骤改为用当前登录用户的非提权权限启动（例如重启后的 explorer.exe），不再以管理员身份拉起资源管理器。"
 }
