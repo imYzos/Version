@@ -1,11 +1,11 @@
 {
-  "version": "1.0.6",
-  "url": "https://github.com/imYzos/Version/releases/download/flux-runner-v1.0.6/FluxRunnerSetup_1.0.6.exe",
+  "version": "1.0.7",
+  "url": "https://github.com/imYzos/Version/releases/download/flux-runner-v1.0.7/FluxRunnerSetup_1.0.7.exe",
   "mirrors": [
-    "https://ghproxy.net/https://github.com/imYzos/Version/releases/download/flux-runner-v1.0.6/FluxRunnerSetup_1.0.6.exe",
-    "https://gh-proxy.com/https://github.com/imYzos/Version/releases/download/flux-runner-v1.0.6/FluxRunnerSetup_1.0.6.exe"
+    "https://ghproxy.net/https://github.com/imYzos/Version/releases/download/flux-runner-v1.0.7/FluxRunnerSetup_1.0.7.exe",
+    "https://gh-proxy.com/https://github.com/imYzos/Version/releases/download/flux-runner-v1.0.7/FluxRunnerSetup_1.0.7.exe"
   ],
-  "sha256": "080a6e655c5c513ab5e8acd50528e33dd6a3427d47f6be44a416e8e7a249688c",
-  "size": 64404087,
-  "notes": "部署前自动创建系统还原点（电脑开着系统保护才会成功），详情页能看到有没有建成；部署开始时的卡顿也修了。"
+  "sha256": "1953be1a345075278727babed51aa6e28213ca2c5a51eddae9401068180d0713",
+  "size": 64406278,
+  "notes": "概览页新增一键创建系统还原点，还能顺手修好被关掉的系统保护；精选库每个包都标了「可完全还原」或「仅还原部分」。"
 }
