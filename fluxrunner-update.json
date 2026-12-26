@@ -1,11 +1,11 @@
 {
-  "version": "1.0.2",
-  "url": "https://github.com/imYzos/Version/releases/download/flux-runner-v1.0.2/FluxRunnerSetup_1.0.2.exe",
+  "version": "1.0.3",
+  "url": "https://github.com/imYzos/Version/releases/download/flux-runner-v1.0.3/FluxRunnerSetup_1.0.3.exe",
   "mirrors": [
-    "https://ghproxy.net/https://github.com/imYzos/Version/releases/download/flux-runner-v1.0.2/FluxRunnerSetup_1.0.2.exe",
-    "https://gh-proxy.com/https://github.com/imYzos/Version/releases/download/flux-runner-v1.0.2/FluxRunnerSetup_1.0.2.exe"
+    "https://ghproxy.net/https://github.com/imYzos/Version/releases/download/flux-runner-v1.0.3/FluxRunnerSetup_1.0.3.exe",
+    "https://gh-proxy.com/https://github.com/imYzos/Version/releases/download/flux-runner-v1.0.3/FluxRunnerSetup_1.0.3.exe"
   ],
-  "sha256": "3ca7255c206533e03fec06153abd6a7d57e0f28e7f6aca9ddc0248431367cdb4",
-  "size": 64209407,
-  "notes": "修复：部署前检查「无待装系统更新」误报（把夸克网盘等软件自更新留下的 PendingFileRenameOperations 当成了系统更新），现在只认 Windows Update / CBS 真正的待重启标记；修复：已下载新版后精选库卡片标题版本号随新版更新（如 Z LAG OS 6.1）；新增：精选库顶部红色提示条与「有更新」筛选。"
+  "sha256": "77537bc07cecae7bd89dfc388375ad643c0ab2cccceac5d9f8c9909d27fd9bca",
+  "size": 64211664,
+  "notes": "新增：已部署详情页「还原范围说明」——列清本次快照可自动还原/无法自动还原的具体项，并逐条说明无法自动还原的怎么恢复；脚本/命令类步骤数量现在会随快照保存；还原确认框同步提示。"
 }
