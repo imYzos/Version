@@ -1,11 +1,11 @@
 {
-  "version": "1.0.5",
-  "url": "https://github.com/imYzos/Version/releases/download/flux-runner-v1.0.5/FluxRunnerSetup_1.0.5.exe",
+  "version": "1.0.6",
+  "url": "https://github.com/imYzos/Version/releases/download/flux-runner-v1.0.6/FluxRunnerSetup_1.0.6.exe",
   "mirrors": [
-    "https://ghproxy.net/https://github.com/imYzos/Version/releases/download/flux-runner-v1.0.5/FluxRunnerSetup_1.0.5.exe",
-    "https://gh-proxy.com/https://github.com/imYzos/Version/releases/download/flux-runner-v1.0.5/FluxRunnerSetup_1.0.5.exe"
+    "https://ghproxy.net/https://github.com/imYzos/Version/releases/download/flux-runner-v1.0.6/FluxRunnerSetup_1.0.6.exe",
+    "https://gh-proxy.com/https://github.com/imYzos/Version/releases/download/flux-runner-v1.0.6/FluxRunnerSetup_1.0.6.exe"
   ],
-  "sha256": "91b8cfc44baa03b040494e268692018c676c5873090267123a99f78a0f971b2b",
-  "size": 64212922,
-  "notes": "还原更完整：整块被删的注册表项、计划任务、服务，还有部署前的电源计划和启动引导配置，现在都会先备份，还原时一起恢复。"
+  "sha256": "080a6e655c5c513ab5e8acd50528e33dd6a3427d47f6be44a416e8e7a249688c",
+  "size": 64404087,
+  "notes": "部署前自动创建系统还原点（电脑开着系统保护才会成功），详情页能看到有没有建成；部署开始时的卡顿也修了。"
 }
