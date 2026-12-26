@@ -1,11 +1,11 @@
 {
-  "version": "1.0.3",
-  "url": "https://github.com/imYzos/Version/releases/download/flux-runner-v1.0.3/FluxRunnerSetup_1.0.3.exe",
+  "version": "1.0.4",
+  "url": "https://github.com/imYzos/Version/releases/download/flux-runner-v1.0.4/FluxRunnerSetup_1.0.4.exe",
   "mirrors": [
-    "https://ghproxy.net/https://github.com/imYzos/Version/releases/download/flux-runner-v1.0.3/FluxRunnerSetup_1.0.3.exe",
-    "https://gh-proxy.com/https://github.com/imYzos/Version/releases/download/flux-runner-v1.0.3/FluxRunnerSetup_1.0.3.exe"
+    "https://ghproxy.net/https://github.com/imYzos/Version/releases/download/flux-runner-v1.0.4/FluxRunnerSetup_1.0.4.exe",
+    "https://gh-proxy.com/https://github.com/imYzos/Version/releases/download/flux-runner-v1.0.4/FluxRunnerSetup_1.0.4.exe"
   ],
-  "sha256": "77537bc07cecae7bd89dfc388375ad643c0ab2cccceac5d9f8c9909d27fd9bca",
-  "size": 64211664,
-  "notes": "新增：已部署详情页「还原范围说明」——列清本次快照可自动还原/无法自动还原的具体项，并逐条说明无法自动还原的怎么恢复；脚本/命令类步骤数量现在会随快照保存；还原确认框同步提示。"
+  "sha256": "6c1dc02f62d263d3b566447c95cc4f21a9ef5f5a254f126c1ba5213bb3eab8af",
+  "size": 64210759,
+  "notes": "已部署详情页新增「还原说明」：用大白话写清哪些能自动还原、哪些不能，以及不能的怎么恢复（修复安装、官方重装、用包里的 Restore 脚本等）。"
 }
