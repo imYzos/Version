@@ -1,11 +1,11 @@
 {
-  "version": "1.0.8",
-  "url": "https://github.com/imYzos/Version/releases/download/flux-runner-v1.0.8/FluxRunnerSetup_1.0.8.exe",
+  "version": "1.0.9",
+  "url": "https://github.com/imYzos/Version/releases/download/flux-runner-v1.0.9/FluxRunnerSetup_1.0.9.exe",
   "mirrors": [
-    "https://ghproxy.net/https://github.com/imYzos/Version/releases/download/flux-runner-v1.0.8/FluxRunnerSetup_1.0.8.exe",
-    "https://gh-proxy.com/https://github.com/imYzos/Version/releases/download/flux-runner-v1.0.8/FluxRunnerSetup_1.0.8.exe"
+    "https://ghproxy.net/https://github.com/imYzos/Version/releases/download/flux-runner-v1.0.9/FluxRunnerSetup_1.0.9.exe",
+    "https://gh-proxy.com/https://github.com/imYzos/Version/releases/download/flux-runner-v1.0.9/FluxRunnerSetup_1.0.9.exe"
   ],
-  "sha256": "fbd665aa20d4f2384fc3aa8b7e5b8bd755cf90d815f958c45faf0421df00ea66",
-  "size": 64406062,
-  "notes": "本机扫到读不出包信息的损坏包/加密包不再显示在资源库里。"
+  "sha256": "c68bd6055e2fa6550de838e28f9cf0fdd20af0330f4216e885486bcd88d8529c",
+  "size": 64406046,
+  "notes": "资源库下架读不出包信息的 VoidOS 2.0；下载完成后会校验包体，读不出包信息的加密包/损坏包自动清除，不给部署。"
 }
