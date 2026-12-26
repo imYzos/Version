@@ -1,11 +1,11 @@
 {
-  "version": "1.0.9",
-  "url": "https://github.com/imYzos/Version/releases/download/flux-runner-v1.0.9/FluxRunnerSetup_1.0.9.exe",
+  "version": "1.1.0",
+  "url": "https://github.com/imYzos/Version/releases/download/flux-runner-v1.1.0/FluxRunnerSetup_1.1.0.exe",
   "mirrors": [
-    "https://ghproxy.net/https://github.com/imYzos/Version/releases/download/flux-runner-v1.0.9/FluxRunnerSetup_1.0.9.exe",
-    "https://gh-proxy.com/https://github.com/imYzos/Version/releases/download/flux-runner-v1.0.9/FluxRunnerSetup_1.0.9.exe"
+    "https://ghproxy.net/https://github.com/imYzos/Version/releases/download/flux-runner-v1.1.0/FluxRunnerSetup_1.1.0.exe",
+    "https://gh-proxy.com/https://github.com/imYzos/Version/releases/download/flux-runner-v1.1.0/FluxRunnerSetup_1.1.0.exe"
   ],
-  "sha256": "c68bd6055e2fa6550de838e28f9cf0fdd20af0330f4216e885486bcd88d8529c",
-  "size": 64406046,
-  "notes": "资源库下架读不出包信息的 VoidOS 2.0；下载完成后会校验包体，读不出包信息的加密包/损坏包自动清除，不给部署。"
+  "sha256": "655f1e36dd5824a6fec2160d41319bbb99efa7eb5c75381647930c23f316b7c3",
+  "size": 64412029,
+  "notes": "部署解析与执行全面对齐 AME Wizard：option/options/builds/cpuArch/oobe/iso/onUpgrade/onUpgradeVersions 过滤规则修正；errorAction（Ignore/Log/Notify/Halt）与 handleExitCodes（含 Retry/RetryError）完整生效；run/cmd/powerShell 支持 wait:false、timeout、真实退出码；注册表默认 scope=AllUsers、operation=Add/Set/Delete、REG_MULTI_SZ 的 \\0 分隔；registryKey 默认 Delete；service 默认 deleteStop=true、支持通配/驱动/Pause/Continue；download 语义对齐（已存在即跳过）；appx 支持 family/package/app 与 unregister。"
 }
