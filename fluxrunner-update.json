@@ -1,11 +1,11 @@
 {
-  "version": "1.1.1",
-  "url": "https://github.com/imYzos/Version/releases/download/flux-runner-v1.1.1/FluxRunnerSetup_1.1.1.exe",
+  "version": "1.1.2",
+  "url": "https://github.com/imYzos/Version/releases/download/flux-runner-v1.1.2/FluxRunnerSetup_1.1.2.exe",
   "mirrors": [
-    "https://ghproxy.net/https://github.com/imYzos/Version/releases/download/flux-runner-v1.1.1/FluxRunnerSetup_1.1.1.exe",
-    "https://gh-proxy.com/https://github.com/imYzos/Version/releases/download/flux-runner-v1.1.1/FluxRunnerSetup_1.1.1.exe"
+    "https://ghproxy.net/https://github.com/imYzos/Version/releases/download/flux-runner-v1.1.2/FluxRunnerSetup_1.1.2.exe",
+    "https://gh-proxy.com/https://github.com/imYzos/Version/releases/download/flux-runner-v1.1.2/FluxRunnerSetup_1.1.2.exe"
   ],
-  "sha256": "f9a0fae5cc237b8dcc6cd29802f07c803eae19391cbb8c3fbd9cee83aedabcf9",
-  "size": 64414339,
-  "notes": "修复无 timeout 的 powerShell 步骤无限等待：默认 600 秒兜底，超时强制结束该脚本及其子进程并继续（不再一挂一小时）；状态行显示当前真实命令与「执行中」计时，不再只显示 powerShell；TrustedInstaller 提权失败后本次部署不再反复重试；新增每步耗时统计（日志末尾输出最慢步骤）；启动强制管理员权限（requireAdministrator 清单 + runas 自动提权重试兜底）。"
+  "sha256": "391d33b05b08b4a2b4e17d7be6e5807be3af7ef1e9f1ee8e081c9c705923d6f7",
+  "size": 64415237,
+  "notes": "本机扫描到的 Playbook 卡片现在会正确显示包内图标（支持 Images/playbook.png 这类子目录图标）；7z 读取包内单文件增加了按文件名递归兜底。"
 }
