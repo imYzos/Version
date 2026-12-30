@@ -1,18 +1,18 @@
 {
-  "version": "6.0.19",
+  "version": "6.0.9",
   "url": "https://gitcode.com/api/v5/repos/imYzos/Version/raw/YzToolSetup.zip?ref=main",
   "mirrors": [
     "https://gitcode.com/api/v5/repos/imYzos/Version/raw/YzToolSetup.zip?ref=main",
-    "https://gh-proxy.com/https://github.com/imYzos/Version/releases/download/v6.0.19/YzToolSetup.zip",
-    "https://ghproxy.net/https://github.com/imYzos/Version/releases/download/v6.0.19/YzToolSetup.zip",
-    "https://github.com/imYzos/Version/releases/download/v6.0.19/YzToolSetup.zip",
+    "https://gh-proxy.com/https://github.com/imYzos/Version/releases/download/v6.0.9/YzToolSetup.zip",
+    "https://ghproxy.net/https://github.com/imYzos/Version/releases/download/v6.0.9/YzToolSetup.zip",
+    "https://github.com/imYzos/Version/releases/download/v6.0.9/YzToolSetup.zip",
     "https://raw.gitcode.com/imYzos/Version/raw/main/YzToolSetup.zip",
-    "https://gitcode.com/imYzos/Version/releases/download/v6.0.19/YzToolSetup.zip",
+    "https://gitcode.com/imYzos/Version/releases/download/v6.0.9/YzToolSetup.zip",
     "https://raw.githubusercontent.com/imYzos/Version/main/YzToolSetup.zip"
   ],
   "archive": true,
-  "sha256": "8aab86c572e993f36069b0d2966f502e96790e65530aab3ddc0b84bf9a872306",
-  "size": 11891117,
+  "sha256": "6bb0caaee256ed7338ab756b4d57f33c5b6e5ac7d942068e60914b8eced6dbd7",
+  "size": 11889669,
   "notes": "修复：电竞模式各游戏执行步骤与自定义向导不一致——PUBG / Apex / 永劫无间 / 无畏契约不再执行本就不适用的全屏优化、CS2 视频设置等跳过项，执行列表与显示项完全一致\n修复：三角洲电竞模式关闭后启动器（delta_force_launcher / deltaforce）仍残留半核亲和性掩码，导致下次启动游戏线程只跑一半核心——关闭模式时同步还原启动器为全核\n修复：关闭电竞模式先切回原电源计划，导致 USB 选择性暂停 / PCIe 链路省电的还原写到旧计划上——现在电源计划最后还原，并让 USB / PCIe 修改后立即重新激活当前方案生效\n修复：关闭电竞模式会误删并重建系统里同名的 YZOS-TimerResolution 基线任务——现在只清理本工具自己创建的旧计时器任务，外部同名任务保持原样\n修复：电竞模式第 15 步「全局计时请求」原本三角洲 / PUBG / Apex / 无畏契约也会单独执行，和它们不做计时器精度的设定冲突——现仅在 CS2 / 永劫无间与计时器精度配套执行，关闭模式时完整还原旧版残留\n修复：电竞模式步骤说明与实际不符——内存优先级实际为 Windows 正常档（不是最高）、全屏优化实际支持三角洲 / CS2 / PUBG / Apex，说明已更正\n调整：三角洲启动项教程和首次开启前置提示的启动参数统一改为 -WarmAllPSOWhenLaunch -corelimit=8。\n调整：所有游戏的电竞模式在 Win10、Win11 下统一自动关闭系统「游戏模式」，关闭电竞模式时按开启前原状态还原。",
   "mandatory": false
 }
