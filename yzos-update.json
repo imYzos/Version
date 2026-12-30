@@ -1,18 +1,18 @@
 {
-  "version": "6.0.10",
+  "version": "6.1.0",
   "url": "https://gitcode.com/api/v5/repos/imYzos/Version/raw/YzToolSetup.zip?ref=main",
   "mirrors": [
     "https://gitcode.com/api/v5/repos/imYzos/Version/raw/YzToolSetup.zip?ref=main",
-    "https://gh-proxy.com/https://github.com/imYzos/Version/releases/download/v6.0.10/YzToolSetup.zip",
-    "https://ghproxy.net/https://github.com/imYzos/Version/releases/download/v6.0.10/YzToolSetup.zip",
-    "https://github.com/imYzos/Version/releases/download/v6.0.10/YzToolSetup.zip",
+    "https://gh-proxy.com/https://github.com/imYzos/Version/releases/download/v6.1.0/YzToolSetup.zip",
+    "https://ghproxy.net/https://github.com/imYzos/Version/releases/download/v6.1.0/YzToolSetup.zip",
+    "https://github.com/imYzos/Version/releases/download/v6.1.0/YzToolSetup.zip",
     "https://raw.gitcode.com/imYzos/Version/raw/main/YzToolSetup.zip",
-    "https://gitcode.com/imYzos/Version/releases/download/v6.0.10/YzToolSetup.zip",
+    "https://gitcode.com/imYzos/Version/releases/download/v6.1.0/YzToolSetup.zip",
     "https://raw.githubusercontent.com/imYzos/Version/main/YzToolSetup.zip"
   ],
   "archive": true,
-  "sha256": "4a4dd7db1a3dfd57d51cec29c7ee6384366ac7a1487f616ee9a0f98ffd26afcf",
-  "size": 11889901,
+  "sha256": "9f1f4879da4b5c4ba8d0bdf2fafc2df87cfe54b9160a1bca7ec86f1907d1a0b5",
+  "size": 11889977,
   "notes": "修复：更新下载两条路径速度不一致——点「立即更新」不再重复联网检查，已下载并校验过的同版本安装包直接复用，每个下载源 8 秒拿不到响应头就立即切换下一个镜像，不再被慢源卡住\n修复：电竞模式各游戏执行步骤与自定义向导不一致——PUBG / Apex / 永劫无间 / 无畏契约不再执行本就不适用的全屏优化、CS2 视频设置等跳过项，执行列表与显示项完全一致\n修复：三角洲电竞模式关闭后启动器（delta_force_launcher / deltaforce）仍残留半核亲和性掩码，导致下次启动游戏线程只跑一半核心——关闭模式时同步还原启动器为全核\n修复：关闭电竞模式先切回原电源计划，导致 USB 选择性暂停 / PCIe 链路省电的还原写到旧计划上——现在电源计划最后还原，并让 USB / PCIe 修改后立即重新激活当前方案生效\n修复：关闭电竞模式会误删并重建系统里同名的 YZOS-TimerResolution 基线任务——现在只清理本工具自己创建的旧计时器任务，外部同名任务保持原样\n修复：电竞模式第 15 步「全局计时请求」原本三角洲 / PUBG / Apex / 无畏契约也会单独执行，和它们不做计时器精度的设定冲突——现仅在 CS2 / 永劫无间与计时器精度配套执行，关闭模式时完整还原旧版残留\n修复：电竞模式步骤说明与实际不符——内存优先级实际为 Windows 正常档（不是最高）、全屏优化实际支持三角洲 / CS2 / PUBG / Apex，说明已更正\n调整：三角洲启动项教程和首次开启前置提示的启动参数统一改为 -WarmAllPSOWhenLaunch -corelimit=8。",
   "mandatory": false
 }
