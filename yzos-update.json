@@ -2,11 +2,12 @@
   "version": "6.0.19",
   "url": "https://gitcode.com/api/v5/repos/imYzos/Version/raw/YzToolSetup.zip?ref=main",
   "mirrors": [
-    "https://raw.gitcode.com/imYzos/Version/raw/main/YzToolSetup.zip",
-    "https://gitcode.com/imYzos/Version/releases/download/v6.0.19/YzToolSetup.zip",
+    "https://gitcode.com/api/v5/repos/imYzos/Version/raw/YzToolSetup.zip?ref=main",
     "https://gh-proxy.com/https://github.com/imYzos/Version/releases/download/v6.0.19/YzToolSetup.zip",
     "https://ghproxy.net/https://github.com/imYzos/Version/releases/download/v6.0.19/YzToolSetup.zip",
     "https://github.com/imYzos/Version/releases/download/v6.0.19/YzToolSetup.zip",
+    "https://raw.gitcode.com/imYzos/Version/raw/main/YzToolSetup.zip",
+    "https://gitcode.com/imYzos/Version/releases/download/v6.0.19/YzToolSetup.zip",
     "https://raw.githubusercontent.com/imYzos/Version/main/YzToolSetup.zip"
   ],
   "archive": true,
