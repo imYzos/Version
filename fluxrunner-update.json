@@ -1,11 +1,11 @@
 {
-  "version": "1.1.5",
-  "url": "https://github.com/imYzos/Version/releases/download/flux-runner-v1.1.5/FluxRunnerSetup_1.1.5.exe",
+  "version": "1.1.6",
+  "url": "https://github.com/imYzos/Version/releases/download/flux-runner-v1.1.6/FluxRunnerSetup_1.1.6.exe",
   "mirrors": [
-    "https://ghproxy.net/https://github.com/imYzos/Version/releases/download/flux-runner-v1.1.5/FluxRunnerSetup_1.1.5.exe",
-    "https://gh-proxy.com/https://github.com/imYzos/Version/releases/download/flux-runner-v1.1.5/FluxRunnerSetup_1.1.5.exe"
+    "https://ghproxy.net/https://github.com/imYzos/Version/releases/download/flux-runner-v1.1.6/FluxRunnerSetup_1.1.6.exe",
+    "https://gh-proxy.com/https://github.com/imYzos/Version/releases/download/flux-runner-v1.1.6/FluxRunnerSetup_1.1.6.exe"
   ],
-  "sha256": "ad0c3eeb71be09afe9cab3d1004b89b3e9a9be265d0292f4ac02314d5305850d",
-  "size": 64463006,
-  "notes": "精选 Playbook 库顶部新增「YZOS 配置工具 · YzPilot 6.1.0」配套软件卡片：可在线下载（断点续传 + SHA-256 校验），下载完成后按钮变为「安装」，直接运行 YzPilot 安装程序。"
+  "sha256": "6e7695950257781327a0e788ec537b7f6fdf829734925738e9bd1c272434d063",
+  "size": 64462119,
+  "notes": "更新 YzOS Ultra · Win10 4.0.29 部署包的下载校验，同步内置清单与重新打包后的 Win10 包（补齐完整 YZOS tools 工具箱）。"
 }
