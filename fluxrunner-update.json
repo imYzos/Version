@@ -1,11 +1,11 @@
 {
-  "version": "1.1.4",
-  "url": "https://github.com/imYzos/Version/releases/download/flux-runner-v1.1.4/FluxRunnerSetup_1.1.4.exe",
+  "version": "1.1.5",
+  "url": "https://github.com/imYzos/Version/releases/download/flux-runner-v1.1.5/FluxRunnerSetup_1.1.5.exe",
   "mirrors": [
-    "https://ghproxy.net/https://github.com/imYzos/Version/releases/download/flux-runner-v1.1.4/FluxRunnerSetup_1.1.4.exe",
-    "https://gh-proxy.com/https://github.com/imYzos/Version/releases/download/flux-runner-v1.1.4/FluxRunnerSetup_1.1.4.exe"
+    "https://ghproxy.net/https://github.com/imYzos/Version/releases/download/flux-runner-v1.1.5/FluxRunnerSetup_1.1.5.exe",
+    "https://gh-proxy.com/https://github.com/imYzos/Version/releases/download/flux-runner-v1.1.5/FluxRunnerSetup_1.1.5.exe"
   ],
-  "sha256": "f5853869f93130b3b0945061614089798cc0f09c52ae3c0a9e07b73a322032b4",
-  "size": 64417103,
-  "notes": "Playbook 库新收录 YzOS 公益版、YzOS Ultra · Win11、YzOS Ultra · Win10 三个官方部署包并配好图标；精选清单支持自定义下载地址。"
+  "sha256": "ad0c3eeb71be09afe9cab3d1004b89b3e9a9be265d0292f4ac02314d5305850d",
+  "size": 64463006,
+  "notes": "精选 Playbook 库顶部新增「YZOS 配置工具 · YzPilot 6.1.0」配套软件卡片：可在线下载（断点续传 + SHA-256 校验），下载完成后按钮变为「安装」，直接运行 YzPilot 安装程序。"
 }
