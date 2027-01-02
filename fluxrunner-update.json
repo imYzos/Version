@@ -1,11 +1,11 @@
 {
-  "version": "1.1.6",
-  "url": "https://github.com/imYzos/Version/releases/download/flux-runner-v1.1.6/FluxRunnerSetup_1.1.6.exe",
+  "version": "1.1.7",
+  "url": "https://github.com/imYzos/Version/releases/download/flux-runner-v1.1.7/FluxRunnerSetup_1.1.7.exe",
   "mirrors": [
-    "https://ghproxy.net/https://github.com/imYzos/Version/releases/download/flux-runner-v1.1.6/FluxRunnerSetup_1.1.6.exe",
-    "https://gh-proxy.com/https://github.com/imYzos/Version/releases/download/flux-runner-v1.1.6/FluxRunnerSetup_1.1.6.exe"
+    "https://ghproxy.net/https://github.com/imYzos/Version/releases/download/flux-runner-v1.1.7/FluxRunnerSetup_1.1.7.exe",
+    "https://gh-proxy.com/https://github.com/imYzos/Version/releases/download/flux-runner-v1.1.7/FluxRunnerSetup_1.1.7.exe"
   ],
-  "sha256": "6e7695950257781327a0e788ec537b7f6fdf829734925738e9bd1c272434d063",
-  "size": 64462119,
-  "notes": "更新 YzOS Ultra · Win10 4.0.29 部署包的下载校验，同步内置清单与重新打包后的 Win10 包（补齐完整 YZOS tools 工具箱）。"
+  "sha256": "3ad8dc021e3098779303e326fe9212cc70512b9cafda81e66cf0b32562b9b9cd",
+  "size": 64462154,
+  "notes": "修复 YzOS Ultra · Win10 4.0.29 部署包的服务备份路径：备份文件统一写入 C:\\YZOS tools\\，与 Win11 一致；内置清单校验值已同步。"
 }

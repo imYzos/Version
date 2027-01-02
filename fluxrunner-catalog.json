@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "updated": "2027-01-02",
   "items": [
     {
@@ -47,7 +47,7 @@
       "Repo": "imYzos/Version",
       "Tag": "yzos-playbooks-20270102",
       "Asset": "YzOS-Ultra-Win10-4.0.29-20270102.apbx",
-      "Sha256": "fed55f1029a2f5622c2f2e39e490fe74b9e5228a938b5713407a2b6069d7ddc8",
+      "Sha256": "0f36ae0dd2636accac21aae601201c765680ad89386aec01576c1e1e770a5252",
       "SizeText": "346.4 MB",
       "ZipInner": "",
       "InnerSha": "",
